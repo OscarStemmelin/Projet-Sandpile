@@ -124,18 +124,6 @@ Ces motifs illustrent la **géométrie abélienne** du modèle.
 
 ---
 
-## Extension : Tremblements de Terre & SOC  
-Le comportement des séismes suit une dynamique similaire :
-
-- accumulation lente d’énergie,  
-- libération brutale lors d’une rupture,  
-- distribution des magnitudes suivant une **loi de Gutenberg–Richter**,  
-- absence d’échelle caractéristique.
-
-Le modèle d’Olami–Feder–Christensen (1992) transpose explicitement le modèle BTW aux failles tectoniques.
-
----
-
 ## Codes fournis  
 Les fichiers SAS fournis permettent :
 
