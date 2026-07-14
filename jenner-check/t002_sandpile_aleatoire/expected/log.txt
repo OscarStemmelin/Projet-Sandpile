@@ -1,0 +1,26 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T020019Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.74 seconds
+  cpu   0.74 seconds
+NOTE: PROC SGPLOT data=distlogs
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=distlogt
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: Option TITLE changed to Regression lin�aire sur la taille des avalanches en log log avec max_taille_avalanche = 90.
+NOTE: PROC REG data=distlogs
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.

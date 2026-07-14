@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-07-14T09:57:35.877479+00:00",
+  "_captured_run_id": "r_6e372ae11c774d0ba16b1d6a1c56b196",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IML",
+    "NOTE: PROC SGPLOT data=distlogs",
+    "NOTE: PROC REG data=distlogs",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR",
+    "requires at least 2 arguments"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

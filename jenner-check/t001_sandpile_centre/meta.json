@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sandpile_centre",
+  "source_file": "SandpileCentre.sas",
+  "source_blob_sha": "d705986e649347700acde3135612932342916056",
+  "source_commit": "e7ebcc15a5597403900f8de0a9e10b5cf2eecaeb",
+  "notes": "Deterministic abelian (centered) sandpile from SandpileCentre.sas. Grid reduced n=301->51 and center seed 100000->4000 so the pile fully stabilizes within a fast captured run; avalanche stabilization loop (loc/mod/redistribution) is byte-for-byte the author's. The interactive IML call heatmapcont display was swapped for a deterministic PRINT of the stabilized-matrix summary (total grains, max pile, count stable) plus the central 5x5 core of the fractal so the captured listing is reproducible."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sandpile_aleatoire",
+  "source_file": "SandpileAleatoire.sas",
+  "source_blob_sha": "a6704d024d16ed464574ec4062f7b06161935848",
+  "source_commit": "e7ebcc15a5597403900f8de0a9e10b5cf2eecaeb",
+  "notes": "Random-deposition sandpile + log-log power-law regression from SandpileAleatoire.sas. Grid reduced n=80->30 and iterations z=200000->3000 for a fast captured run (uniform(1) uses a fixed positive seed, so the run is deterministic). The avalanche loop, tabulate/frequency conversion, log-log transform, exported datasets (distlogs/distlogt), both PROC SGPLOT log-log scatters, and the PROC REG linear regression on avalanche sizes are the author's, unchanged. Only the three interactive IML display calls (call heatmapcont + two call histogram) were dropped; the proc-based SGPLOT/REG carry the analysis."
+}
