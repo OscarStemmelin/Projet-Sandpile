@@ -1,0 +1,23 @@
+              Regression lin�aire sur la taille des avalanches en log log avec max_taille_avalanche = 90
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_freq_s                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        49.93760     49.93760    118.14    <.0001
+Error                  75        31.70357      0.42271                    
+Corrected Total        76        81.64117                                 
+
+Root MSE           0.65016    R-Square            0.6117
+Dependent Mean      -5.75086    Adj R-Sq            0.6065
+Coeff Var        -11.30553
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -2.64446         0.29525     -8.96    <.0001
+LOG_S             1  -0.88734         0.08164    -10.87    <.0001
+

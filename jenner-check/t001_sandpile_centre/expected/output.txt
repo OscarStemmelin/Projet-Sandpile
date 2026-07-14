@@ -1,0 +1,11 @@
+    4000
+       3
+    2601
+
+Coeur central 5x5 du motif fractal
+       2       2       0       2       2
+       2       2       2       2       2
+       0       2       0       2       0
+       2       2       2       2       2
+       2       2       0       2       2
+
